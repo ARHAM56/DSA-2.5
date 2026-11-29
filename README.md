@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0279-perfect-squares](https://github.com/ARHAM56/DSA-2.5/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/ARHAM56/DSA-2.5/tree/master/0322-coin-change) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/ARHAM56/DSA-2.5/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ARHAM56/DSA-2.5/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Combinatorics
 |  |
@@ -214,12 +215,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/ARHAM56/DSA-2.5/tree/master/0096-unique-binary-search-trees) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ARHAM56/DSA-2.5/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/ARHAM56/DSA-2.5/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ARHAM56/DSA-2.5/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/ARHAM56/DSA-2.5/tree/master/0096-unique-binary-search-trees) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/ARHAM56/DSA-2.5/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ARHAM56/DSA-2.5/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
 |  |
@@ -228,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/ARHAM56/DSA-2.5/tree/master/0096-unique-binary-search-trees) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ARHAM56/DSA-2.5/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/ARHAM56/DSA-2.5/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ARHAM56/DSA-2.5/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Stack
 |  |
@@ -348,4 +352,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/ARHAM56/DSA-2.5/tree/master/0783-minimum-distance-between-bst-nodes) |
 <!---LeetCode Topics End-->
