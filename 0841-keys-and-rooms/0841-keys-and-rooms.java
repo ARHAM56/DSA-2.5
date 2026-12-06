@@ -1,15 +1,25 @@
 class Solution {
     private void dfs(List<List<Integer>> rooms , int i  , int[] visited )
     {
+        
         visited[i]=1;
-        for(int room : rooms.get(i))
+        List <Integer> key= rooms.get(i);
+        
+        for(int j=0 ; j<key.size() ; j++)
+
         {
-            if(visited[room]==0)
+            
+            int nextroom=key.get(j);
+
+            if(visited[nextroom]==0)
+            
             {
-                dfs(rooms , room , visited );
+                dfs(rooms , nextroom , visited );
+                
 
             }
             
+
 
         }
     }
