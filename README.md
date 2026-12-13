@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/ARHAM56/DSA-2.5/tree/master/0435-non-overlapping-intervals) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ARHAM56/DSA-2.5/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0542-01-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/ARHAM56/DSA-2.5/tree/master/0560-subarray-sum-equals-k) |
 | [0658-find-k-closest-elements](https://github.com/ARHAM56/DSA-2.5/tree/master/0658-find-k-closest-elements) |
 | [0733-flood-fill](https://github.com/ARHAM56/DSA-2.5/tree/master/0733-flood-fill) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/ARHAM56/DSA-2.5/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/ARHAM56/DSA-2.5/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0542-01-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/ARHAM56/DSA-2.5/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/ARHAM56/DSA-2.5/tree/master/0994-rotting-oranges) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ARHAM56/DSA-2.5/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/ARHAM56/DSA-2.5/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/ARHAM56/DSA-2.5/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/ARHAM56/DSA-2.5/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/ARHAM56/DSA-2.5/tree/master/0678-valid-parenthesis-string) |
 | [0902-numbers-at-most-n-given-digit-set](https://github.com/ARHAM56/DSA-2.5/tree/master/0902-numbers-at-most-n-given-digit-set) |
 | [0907-sum-of-subarray-minimums](https://github.com/ARHAM56/DSA-2.5/tree/master/0907-sum-of-subarray-minimums) |
@@ -207,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0210-course-schedule-ii) |
 | [0279-perfect-squares](https://github.com/ARHAM56/DSA-2.5/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/ARHAM56/DSA-2.5/tree/master/0322-coin-change) |
+| [0542-01-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/ARHAM56/DSA-2.5/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/ARHAM56/DSA-2.5/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/ARHAM56/DSA-2.5/tree/master/0733-flood-fill) |
