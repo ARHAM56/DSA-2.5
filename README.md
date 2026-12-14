@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/ARHAM56/DSA-2.5/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/ARHAM56/DSA-2.5/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ARHAM56/DSA-2.5/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/ARHAM56/DSA-2.5/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/ARHAM56/DSA-2.5/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/ARHAM56/DSA-2.5/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ARHAM56/DSA-2.5/tree/master/1971-find-if-path-exists-in-graph) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/ARHAM56/DSA-2.5/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ARHAM56/DSA-2.5/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/ARHAM56/DSA-2.5/tree/master/0684-redundant-connection) |
+| [0785-is-graph-bipartite](https://github.com/ARHAM56/DSA-2.5/tree/master/0785-is-graph-bipartite) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ARHAM56/DSA-2.5/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ARHAM56/DSA-2.5/tree/master/1971-find-if-path-exists-in-graph) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/ARHAM56/DSA-2.5/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/ARHAM56/DSA-2.5/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/ARHAM56/DSA-2.5/tree/master/0684-redundant-connection) |
+| [0785-is-graph-bipartite](https://github.com/ARHAM56/DSA-2.5/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/ARHAM56/DSA-2.5/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ARHAM56/DSA-2.5/tree/master/1971-find-if-path-exists-in-graph) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/ARHAM56/DSA-2.5/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -403,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/ARHAM56/DSA-2.5/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/ARHAM56/DSA-2.5/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ARHAM56/DSA-2.5/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/ARHAM56/DSA-2.5/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/ARHAM56/DSA-2.5/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ARHAM56/DSA-2.5/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
@@ -414,4 +418,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/ARHAM56/DSA-2.5/tree/master/0207-course-schedule) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/ARHAM56/DSA-2.5/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/ARHAM56/DSA-2.5/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
