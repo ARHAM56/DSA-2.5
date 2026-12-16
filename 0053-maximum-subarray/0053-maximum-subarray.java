@@ -1,24 +1,18 @@
 class Solution {
     public int maxSubArray(int[] nums) {
-
-        int prefix = 0;
-        int minPrefix = 0;
-        int maxSum = Integer.MIN_VALUE;
-
-        for (int i = 0; i < nums.length; i++) {
-
-            prefix += nums[i];
-
+        int max=Integer.MIN_VALUE;
+        int sum=0;
+        for(int i=0 ; i< nums.length ; i++)
+        {
+            sum=sum + nums[i];
+            max=Math.max(max , sum);
+            if(sum < 0)
+            {
+                sum=0;
+            }
             
-
-            // Maximum subarray ending at i
-            maxSum = Math.max(maxSum, prefix - minPrefix);
-             // Update minimum prefix sum
-            minPrefix = Math.min(minPrefix, prefix);
-
-           
         }
-
-        return maxSum;
+        return max;
+        
     }
 }
