@@ -1,20 +1,27 @@
 class Solution {
     public int maxProduct(int[] nums) {
-        int n= nums.length;
-        int max= Integer.MIN_VALUE;
-        for(int i=0 ; i< n ; i++)
+        int max=nums[0];
+        int min=nums[0];
+        int ans=nums[0];
+        for(int i=1 ; i<nums.length ; i++)
         {
-            int product=1;
-            for(int j=i ; j<n ; j++)
+            int num= nums[i];
+            if(num < 0 )
             {
-                product=nums[j]*product;
-                max= Math.max(max , product);
-                
-
+                int temp = max;
+                max=min;
+                min= temp;
             }
 
+
+            max= Math.max(num , max * num);
+            min = Math.min(num , min*num);
+            ans= Math.max( ans , max);
+
+
+
+
         }
-        return max;
-        
+        return ans;
     }
 }
