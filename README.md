@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ARHAM56/DSA-2.5/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/ARHAM56/DSA-2.5/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/ARHAM56/DSA-2.5/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ARHAM56/DSA-2.5/tree/master/0055-jump-game) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ARHAM56/DSA-2.5/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/ARHAM56/DSA-2.5/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/ARHAM56/DSA-2.5/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/ARHAM56/DSA-2.5/tree/master/0169-majority-element) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ARHAM56/DSA-2.5/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ARHAM56/DSA-2.5/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/ARHAM56/DSA-2.5/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/ARHAM56/DSA-2.5/tree/master/0061-rotate-list) |
