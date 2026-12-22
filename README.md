@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/ARHAM56/DSA-2.5/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ARHAM56/DSA-2.5/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/ARHAM56/DSA-2.5/tree/master/0085-maximal-rectangle) |
+| [0088-merge-sorted-array](https://github.com/ARHAM56/DSA-2.5/tree/master/0088-merge-sorted-array) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ARHAM56/DSA-2.5/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0120-triangle](https://github.com/ARHAM56/DSA-2.5/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/ARHAM56/DSA-2.5/tree/master/0130-surrounded-regions) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/ARHAM56/DSA-2.5/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/ARHAM56/DSA-2.5/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/ARHAM56/DSA-2.5/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/ARHAM56/DSA-2.5/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/ARHAM56/DSA-2.5/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/ARHAM56/DSA-2.5/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ARHAM56/DSA-2.5/tree/master/0217-contains-duplicate) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/ARHAM56/DSA-2.5/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/ARHAM56/DSA-2.5/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/ARHAM56/DSA-2.5/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/ARHAM56/DSA-2.5/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/ARHAM56/DSA-2.5/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ARHAM56/DSA-2.5/tree/master/0160-intersection-of-two-linked-lists) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ARHAM56/DSA-2.5/tree/master/0532-k-diff-pairs-in-an-array) |
