@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ARHAM56/DSA-2.5/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/ARHAM56/DSA-2.5/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/ARHAM56/DSA-2.5/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/ARHAM56/DSA-2.5/tree/master/0031-next-permutation) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ARHAM56/DSA-2.5/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ARHAM56/DSA-2.5/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/ARHAM56/DSA-2.5/tree/master/0076-minimum-window-substring) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ARHAM56/DSA-2.5/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
