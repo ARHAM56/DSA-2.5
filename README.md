@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/ARHAM56/DSA-2.5/tree/master/0088-merge-sorted-array) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ARHAM56/DSA-2.5/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0120-triangle](https://github.com/ARHAM56/DSA-2.5/tree/master/0120-triangle) |
+| [0128-longest-consecutive-sequence](https://github.com/ARHAM56/DSA-2.5/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/ARHAM56/DSA-2.5/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/ARHAM56/DSA-2.5/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/ARHAM56/DSA-2.5/tree/master/0135-candy) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/ARHAM56/DSA-2.5/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/ARHAM56/DSA-2.5/tree/master/0076-minimum-window-substring) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ARHAM56/DSA-2.5/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/ARHAM56/DSA-2.5/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/ARHAM56/DSA-2.5/tree/master/0138-copy-list-with-random-pointer) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ARHAM56/DSA-2.5/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/ARHAM56/DSA-2.5/tree/master/0169-majority-element) |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ARHAM56/DSA-2.5/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/ARHAM56/DSA-2.5/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/ARHAM56/DSA-2.5/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ARHAM56/DSA-2.5/tree/master/0547-number-of-provinces) |
