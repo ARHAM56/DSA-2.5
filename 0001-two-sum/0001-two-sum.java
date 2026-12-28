@@ -3,21 +3,18 @@ class Solution {
         
 
         int n=nums.length;
+        HashMap<Integer , Integer> hm =new HashMap<>();
      
         for(int i=0 ; i<n ; i++)
         {
-            int sum=0;
-
-            for(int j=i+1 ; j < n ; j++)
+            if(hm.containsKey(target - nums[i]))
             {
-               
-                if(nums[i] + nums[j] ==target)
-                {
-                    return new int[]{i , j};
-                }
+                return new int []{  hm.get(target -nums[i] ) ,i} ;
             }
-            
+            hm.put(nums[i] , i);
+
         }
-        return new int[]{-1,-1};
+        return new int []{ -1 , -1};
+        
     }
 }
