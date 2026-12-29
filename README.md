@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/ARHAM56/DSA-2.5/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/ARHAM56/DSA-2.5/tree/master/0135-candy) |
 | [0152-maximum-product-subarray](https://github.com/ARHAM56/DSA-2.5/tree/master/0152-maximum-product-subarray) |
+| [0162-find-peak-element](https://github.com/ARHAM56/DSA-2.5/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/ARHAM56/DSA-2.5/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/ARHAM56/DSA-2.5/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/ARHAM56/DSA-2.5/tree/master/0200-number-of-islands) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/ARHAM56/DSA-2.5/tree/master/0162-find-peak-element) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0493-reverse-pairs](https://github.com/ARHAM56/DSA-2.5/tree/master/0493-reverse-pairs) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ARHAM56/DSA-2.5/tree/master/0532-k-diff-pairs-in-an-array) |
