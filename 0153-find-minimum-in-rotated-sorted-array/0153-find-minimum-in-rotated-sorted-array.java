@@ -1,19 +1,33 @@
 class Solution {
     public int findMin(int[] nums) {
+        int n= nums.length;
+        int i=0;
+        int j=nums.length-1;
+        int p1=Integer.MAX_VALUE;
         
-        int j=nums.length;
-        int min = Integer.MAX_VALUE;
-        for(int i=0 ; i<j ; i++)
+        
+        while(i <= j)
         {
-            if(min > nums[i])
+            int mid= (i+j)/2;
+            
+            if( nums[mid] >= nums[i])
             {
-                min=nums[i];
+                p1=Math.min(p1, nums[i]);
+                i=mid +1;
+                
 
             }
+            else
+            {
+                p1=Math.min(p1 , nums[mid]);
 
-
+                j=mid -1;
+                
+            }
         }
-        return min;
+        return p1;
+
+
         
         
     }
