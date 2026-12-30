@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/ARHAM56/DSA-2.5/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/ARHAM56/DSA-2.5/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0229-majority-element-ii) |
+| [0240-search-a-2d-matrix-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0240-search-a-2d-matrix-ii) |
 | [0322-coin-change](https://github.com/ARHAM56/DSA-2.5/tree/master/0322-coin-change) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/ARHAM56/DSA-2.5/tree/master/0435-non-overlapping-intervals) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ARHAM56/DSA-2.5/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ARHAM56/DSA-2.5/tree/master/0162-find-peak-element) |
+| [0240-search-a-2d-matrix-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0493-reverse-pairs](https://github.com/ARHAM56/DSA-2.5/tree/master/0493-reverse-pairs) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ARHAM56/DSA-2.5/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/ARHAM56/DSA-2.5/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/ARHAM56/DSA-2.5/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/ARHAM56/DSA-2.5/tree/master/0200-number-of-islands) |
+| [0240-search-a-2d-matrix-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0542-01-matrix](https://github.com/ARHAM56/DSA-2.5/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/ARHAM56/DSA-2.5/tree/master/0733-flood-fill) |
@@ -374,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ARHAM56/DSA-2.5/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0148-sort-list](https://github.com/ARHAM56/DSA-2.5/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/ARHAM56/DSA-2.5/tree/master/0169-majority-element) |
+| [0240-search-a-2d-matrix-ii](https://github.com/ARHAM56/DSA-2.5/tree/master/0240-search-a-2d-matrix-ii) |
 | [0493-reverse-pairs](https://github.com/ARHAM56/DSA-2.5/tree/master/0493-reverse-pairs) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ARHAM56/DSA-2.5/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Simulation
