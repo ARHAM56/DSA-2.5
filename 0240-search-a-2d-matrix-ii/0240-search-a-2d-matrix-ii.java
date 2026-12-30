@@ -5,7 +5,7 @@ class Solution {
         int row=0;
         int col=m-1;
 
-        while(row <= n-1 && col >=0 )
+        while(row < n && col >=0 )
         {
             
 
