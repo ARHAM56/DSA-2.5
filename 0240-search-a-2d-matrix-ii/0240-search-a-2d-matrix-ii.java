@@ -13,7 +13,7 @@ class Solution {
             {
                 return true;
             }
-            if(nums[row][col] > target)
+            else if(nums[row][col] > target)
             {
                 col--;
 
