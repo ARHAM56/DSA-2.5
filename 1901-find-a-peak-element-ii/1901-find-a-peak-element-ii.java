@@ -5,7 +5,7 @@ class Solution {
         int n = nums.length;
         int m = nums[0].length;
 
-        // Only one row
+        
         if(n == 1)
         {
             for(int j = 0; j < m; j++)
@@ -18,7 +18,7 @@ class Solution {
             }
         }
 
-        // Only one column
+       
         if(m == 1)
         {
             for(int i = 0; i < n; i++)
